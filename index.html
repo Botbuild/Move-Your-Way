@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Move Your Way | Nike Campaign</title>
+  <meta name="description" content="A Nike-inspired campaign that helps non-sporty kids discover movement as creative, social, personal, and fun.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Move Your Way home">
+      <span class="swoosh" aria-hidden="true"></span>
+      <span>Move Your Way</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#movement">Movement</a>
+      <a href="#style">Find Your Style</a>
+      <a href="#challenge">Challenge</a>
+      <a href="#join">Join</a>
+    </nav>
+    <a class="header-cta" href="#challenge">Start</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Move Your Way campaign">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-photo hero-photo-main"></div>
+        <div class="hero-photo hero-photo-small"></div>
+        <div class="kinetic-type">
+          <span>Dance</span>
+          <span>Walk</span>
+          <span>Roll</span>
+          <span>Explore</span>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">Movement belongs to everyone.</p>
+        <h1>Move Your Way</h1>
+        <p>You don't have to be an athlete to move. Make it creative, social, quiet, loud, solo, shared, weird, joyful, and completely yours.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#style">Find Your Move</a>
+          <a class="button button-light" href="#movement">Explore Ideas</a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">Scroll</div>
+    </section>
+
+    <section class="section movement-section" id="movement">
+      <div class="section-kicker">Redefining Movement</div>
+      <div class="section-heading">
+        <h2>It counts when it feels like you.</h2>
+        <p>Movement is not only practice, drills, teams, or scoreboards. It can be self-expression, fresh air, a shared laugh, a new route home, or a rhythm you made up in your room.</p>
+      </div>
+      <div class="movement-grid" id="movementGrid" aria-label="Movement examples"></div>
+    </section>
+
+    <section class="why-section" id="why">
+      <div class="why-photo" aria-hidden="true"></div>
+      <div class="why-copy">
+        <div class="section-kicker">Why This Matters</div>
+        <h2>Pressure can make movement feel like it belongs to someone else.</h2>
+        <p>For a lot of kids, sports culture can feel loud, competitive, and impossible to enter. Move Your Way changes the entry point: no tryouts, no ranking, no perfect form required.</p>
+        <div class="challenge-list">
+          <span>Fear of competition</span>
+          <span>Feeling left out</span>
+          <span>Low confidence</span>
+          <span>Pressure to perform</span>
+        </div>
+        <div class="impact-grid">
+          <article>
+            <strong>Mental health</strong>
+            <span>Clear your head and reset your mood.</span>
+          </article>
+          <article>
+            <strong>Confidence</strong>
+            <span>Build trust in your body at your own pace.</span>
+          </article>
+          <article>
+            <strong>Creativity</strong>
+            <span>Turn movement into style, rhythm, and play.</span>
+          </article>
+          <article>
+            <strong>Connection</strong>
+            <span>Move with friends without keeping score.</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section style-section" id="style">
+      <div class="section-kicker">Find Your Style</div>
+      <div class="section-heading">
+        <h2>Your personality can lead the way.</h2>
+        <p>Pick the energy that sounds most like you and get movement ideas that fit your mood, not somebody else's definition of athletic.</p>
+      </div>
+      <div class="style-layout">
+        <div class="style-picker" role="list" aria-label="Movement personalities">
+          <button class="style-card active" type="button" data-style="explorer">
+            <span>Explorer</span>
+            <small>Curious, outside, route-finding</small>
+          </button>
+          <button class="style-card" type="button" data-style="creator">
+            <span>Creator</span>
+            <small>Rhythm, art, expression</small>
+          </button>
+          <button class="style-card" type="button" data-style="socializer">
+            <span>Socializer</span>
+            <small>Friends, laughs, shared plans</small>
+          </button>
+          <button class="style-card" type="button" data-style="adventurer">
+            <span>Adventurer</span>
+            <small>Wheels, trails, new skills</small>
+          </button>
+          <button class="style-card" type="button" data-style="relaxed">
+            <span>Relaxed Mover</span>
+            <small>Low-pressure, calm, steady</small>
+          </button>
+        </div>
+        <aside class="recommendation-panel" aria-live="polite">
+          <div class="rec-image" id="recImage" aria-hidden="true"></div>
+          <div>
+            <p class="eyebrow" id="recLabel">Explorer</p>
+            <h3 id="recTitle">Try a photo walk with a friend.</h3>
+            <p id="recCopy">Choose a route, take five pictures of things you never noticed, and let curiosity set the pace.</p>
+          </div>
+          <div class="rec-tags" id="recTags"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="stories-section" id="stories">
+      <div class="section-kicker">Community Stories</div>
+      <div class="section-heading">
+        <h2>Real movement. No scoreboard.</h2>
+        <p>Different personalities, different routes, same message: your way is a real way.</p>
+      </div>
+      <div class="story-track">
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Teen dancing in a bright street scene">
+          <div>
+            <blockquote>"I started dancing after school because nobody was judging the moves."</blockquote>
+            <p>Maya found confidence by making short dance clips with two friends between classes.</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Friends walking outside in warm light">
+          <div>
+            <blockquote>"Walking became our way to talk without sitting still all day."</blockquote>
+            <p>Jay and Sam turned the long route home into a daily reset.</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1533107862482-0e6974b06ec4?auto=format&fit=crop&w=900&q=80" alt="Young person riding a skateboard outdoors">
+          <div>
+            <blockquote>"Skating gave me something to practice that still felt like play."</blockquote>
+            <p>Alex learned one small trick at a time and built a style that felt personal.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="benefits-band" aria-label="Campaign benefits">
+      <article>
+        <span>01</span>
+        <strong>Inclusive by design</strong>
+        <p>Every idea has an easy entry point and a no-pressure version.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <strong>Self-expression first</strong>
+        <p>Movement becomes a way to show personality, not prove performance.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <strong>Personal growth</strong>
+        <p>Small choices build energy, confidence, and momentum over time.</p>
+      </article>
+      <article>
+        <span>04</span>
+        <strong>Fun that sticks</strong>
+        <p>When movement feels enjoyable, it is easier to come back tomorrow.</p>
+      </article>
+    </section>
+
+    <section class="section challenge-section" id="challenge">
+      <div class="challenge-head">
+        <div>
+          <div class="section-kicker">Take The Challenge</div>
+          <h2>Move Your Way Challenge</h2>
+          <p>Complete as many low-pressure movement moments as you want. Your progress is saved on this device.</p>
+        </div>
+        <div class="progress-ring" aria-label="Challenge progress">
+          <svg viewBox="0 0 120 120" role="img" aria-hidden="true">
+            <circle cx="60" cy="60" r="49"></circle>
+            <circle id="progressCircle" cx="60" cy="60" r="49"></circle>
+          </svg>
+          <strong id="progressPercent">0%</strong>
+        </div>
+      </div>
+      <div class="challenge-grid" id="challengeGrid"></div>
+      <div class="badge-row" id="badgeRow" aria-label="Achievement badges"></div>
+    </section>
+
+    <section class="gallery-section" id="join">
+      <div class="gallery-copy">
+        <div class="section-kicker">Share Your Movement Style</div>
+        <h2>Build the wall with your own way to move.</h2>
+        <p>Add a movement moment to the community gallery. It stays in your browser, but the idea is bigger: make movement visible for people who never saw themselves in sports.</p>
+      </div>
+      <form class="gallery-form" id="galleryForm">
+        <label>
+          <span>Name</span>
+          <input id="galleryName" type="text" maxlength="24" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Movement style</span>
+          <input id="galleryMove" type="text" maxlength="48" placeholder="Sunset walk, kitchen dance, park ride..." required>
+        </label>
+        <button class="button button-dark" type="submit">Add To Gallery</button>
+      </form>
+      <div class="gallery-wall" id="galleryWall" aria-live="polite"></div>
+    </section>
+
+    <section class="final-cta">
+      <div>
+        <p class="eyebrow">No uniform required.</p>
+        <h2>Start small. Start weird. Start with what feels good.</h2>
+      </div>
+      <div class="final-actions">
+        <a class="button button-light" href="#style">Choose Your Style</a>
+        <a class="button button-dark" href="#challenge">Start A Challenge</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/site.js" defer></script>
+</body>
+</html>
